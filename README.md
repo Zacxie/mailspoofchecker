@@ -45,8 +45,8 @@ It can also optionally perform **network lookups** (PTR/rDNS, forward-confirmed 
 Clone this repository:
 
 ```bash
-git clone https://github.com/Zacxie/mailspoofcheck.git
-cd mailspoofcheck
+git clone https://github.com/Zacxie/mailspoofchecker.git
+cd mailspoofchecker
 ```
 ---
 
